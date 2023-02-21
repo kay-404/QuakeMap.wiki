@@ -1,1 +1,1 @@
-//
+The players are spawned from the main four rooms that connect to the center. 
