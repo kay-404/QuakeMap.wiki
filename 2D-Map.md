@@ -1,7 +1,6 @@
-
-![Key](https://user-images.githubusercontent.com/92825245/220482098-f45a70ea-c369-4263-a642-724ab073e51b.jpg)
 ![Map](https://user-images.githubusercontent.com/92825245/220482125-8166084d-3839-47c8-a99d-af00c4b1c46c.jpg)
 ![SecondFloor](https://user-images.githubusercontent.com/92825245/220482141-0f4ce3ae-4710-4759-93f6-dcded000399e.jpg)
+![Key](https://user-images.githubusercontent.com/92825245/220482098-f45a70ea-c369-4263-a642-724ab073e51b.jpg)
 
 
-The players are spawned from the main four rooms that connect to the center. 
+The players are spawned from the main four rooms that connect to the center. There's two guns that the player can pick up: the grenade launcher and the thunderbolt. The thunderbolt does not have any ammo pickups for it. There are a few locations to pick up ammo for the shotgun (the starter weapon) and there's one place to get more ammo for the grenade launcher. The second level gives the player a spot to shoot downwards into the middle room, this give the player an advantage by having the upper ground but if another player has one of the other weapons it will be easy to shoot them from down below. The hedge maze has some rewards for those who want to explore, there's a new weapon and some ammo scattered through the maze. There's only one way into the maze and if the player gets through to the other side there's a health pickup and they can return to the main part of the map.
