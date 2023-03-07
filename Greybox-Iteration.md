@@ -22,4 +22,7 @@ I added in a lot of sculptural/functional pieces to fill the space, add cover, a
 ![image](https://user-images.githubusercontent.com/92825245/223526176-c0113627-5c96-4959-b1a2-3c842265ac61.png)
 There are still some empty spaces throughout the map, but I wanted some empty space so the map wouldn't be too overwhelming or messy looking. This also forces players to be out in the open so short periods of time while they run through these sections.
 
+![image](https://user-images.githubusercontent.com/92825245/223564829-216f10e7-2bd4-499a-b259-0b31b812dc29.png)
+A big difference in my Greybox from the initial plan for the map is I took out the hedge maze idea. Instead, I added another hallway that connects two areas of the map. I think this worked out better because I have a maze-like area on the other side of the map so having two would've been redundant. 
+
 Everything in the map is now functional and the next step will be texturing and lighting.
