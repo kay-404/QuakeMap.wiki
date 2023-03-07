@@ -1,4 +1,5 @@
 From the first playtest session I've made many changes to my map which includes some scaling down, adding in arches/columns/etc., and adding some more passageways to connect to other parts of the map. 
+
 Before:
 ![QuakeGreyBox1](https://user-images.githubusercontent.com/92825245/223524467-9c7ef9e4-3739-4e36-b86f-fa981993339c.jpg)
 This is the main area that connects to the smaller rooms, so there are three connecting hallways. In the picture above, theses hallways are empty and have no cover so it was very difficult for a player to outrun another player. The emptiness made the experience less fun.
