@@ -2,7 +2,7 @@ From the first playtest session I've made many changes to my map which includes 
 
 Before:
 ![QuakeGreyBox1](https://user-images.githubusercontent.com/92825245/223524467-9c7ef9e4-3739-4e36-b86f-fa981993339c.jpg)
-This is the main area that connects to the smaller rooms, so there are three connecting hallways. In the picture above, theses hallways are empty and have no cover so it was very difficult for a player to outrun another player. The emptiness made the experience less fun.
+This is the main area that connects to the smaller rooms, so there are three connecting hallways. In the picture above, these hallways are empty and have no cover so it was very difficult for a player to outrun another player. The emptiness made the experience less fun.
 
 After:
 ![image](https://user-images.githubusercontent.com/92825245/223524691-2cae02e4-0d36-4644-97bb-3825648cff07.png)
