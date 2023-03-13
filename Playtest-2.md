@@ -11,5 +11,5 @@ It was clear people thought that the map was too big. I agree, the ceilings were
 This kind of response was common, people were all over the place with their ratings. So I had to take each vote into account, some people thought there was enough verticality and others disagreed. I will need to figure out a way to get these ratings closer instead of some people being at a 4 and others at a 9.
 
 Things to fix for the next playtest session:
--scaling down the map (people thought it was too difficult to find other players)
--adding more verticality (ratings for this was not concise)
+* scaling down the map (people thought it was too difficult to find other players)
+* adding more verticality (ratings for this was not concise)
